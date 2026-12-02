@@ -31,8 +31,9 @@ To write an NS2 program to observe the performance of the network with Carrier S
 18. Close the trace and name files, and execute the network animation file.  
 19. At a specific time, call the finish procedure.  
 20. Stop the program.
-## PROGRAM:
 
+## PROGRAM:
+```
 #Lan simulation – mac.tcl setns [new Simulator] #define color for data flows
 $ns color 1 blue
 $ns color 2 red
@@ -88,22 +89,13 @@ $nsat 7.0 "$ftp stop"
 $ns at 7.5 "$cbr stop"
 $ns at 8.0 "finish"
 $ns run
-
+```
 
 ## 📊 MODEL OUTPUT
-<img src="C:\Users\Latha\OneDrive\Pictures\Screenshots\code block 2.png" alt="Code block 2" width="200"/>
 
+<img width="490" height="570" alt="image" src="https://github.com/user-attachments/assets/5361f2f7-27e1-4536-97d8-feb4dbb33e23" />
 
-## 📝 MARK ALLOCATION
-
-| Criteria      | Total Marks | Marks Obtained |
-|---------------|-------------|----------------|
-| Performance   | 20          |                |
-| Observation   | 20          |                |
-| Record        | 20          |                |
-| Output        | 20          |                |
-| Viva          | 20          |                |
-| **Total**     | **100**     |                |
+<img width="490" height="570" alt="image" src="https://github.com/user-attachments/assets/fa9e7493-32d9-41cf-aae7-2d8008e382e3" />
 
 ## ✅ RESULT
 Thus, the performance of the network with Carrier Sense Multiple Access/Collision Detection is verified using NS2 simulation.
