@@ -93,9 +93,6 @@ $ns run
 
 ## 📊 MODEL OUTPUT
 
-<img width="490" height="570" alt="image" src="https://github.com/user-attachments/assets/5361f2f7-27e1-4536-97d8-feb4dbb33e23" />
-
-<img width="490" height="570" alt="image" src="https://github.com/user-attachments/assets/fa9e7493-32d9-41cf-aae7-2d8008e382e3" />
 
 ## ✅ RESULT
 Thus, the performance of the network with Carrier Sense Multiple Access/Collision Detection is verified using NS2 simulation.
